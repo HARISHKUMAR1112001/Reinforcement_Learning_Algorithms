@@ -1,0 +1,38 @@
+{"time":"2025-11-26T10:35:16.649329285Z","level":"INFO","msg":"stream: starting","core version":"0.19.7","symlink path":"/content/wandb/run-20251126_103516-tsi4678z/logs/debug-core.log"}
+{"time":"2025-11-26T10:35:16.752219675Z","level":"INFO","msg":"created new stream","id":"tsi4678z"}
+{"time":"2025-11-26T10:35:16.75226348Z","level":"INFO","msg":"stream: started","id":"tsi4678z"}
+{"time":"2025-11-26T10:35:16.75230884Z","level":"INFO","msg":"writer: Do: started","stream_id":"tsi4678z"}
+{"time":"2025-11-26T10:35:16.75231269Z","level":"INFO","msg":"handler: started","stream_id":"tsi4678z"}
+{"time":"2025-11-26T10:35:16.752353854Z","level":"INFO","msg":"sender: started","stream_id":"tsi4678z"}
+{"time":"2025-11-26T10:35:17.697596829Z","level":"INFO","msg":"Starting system monitor"}
+{"time":"2025-11-26T11:11:20.090826445Z","level":"INFO","msg":"Pausing system monitor"}
+{"time":"2025-11-26T11:17:20.784827208Z","level":"INFO","msg":"Resuming system monitor"}
+{"time":"2025-11-26T11:17:21.436235789Z","level":"INFO","msg":"Pausing system monitor"}
+{"time":"2025-11-26T11:20:08.358501941Z","level":"INFO","msg":"Resuming system monitor"}
+{"time":"2025-11-26T11:20:10.59932108Z","level":"INFO","msg":"Pausing system monitor"}
+{"time":"2025-11-26T11:20:33.365358194Z","level":"INFO","msg":"Resuming system monitor"}
+{"time":"2025-11-26T11:20:35.25569577Z","level":"INFO","msg":"Pausing system monitor"}
+{"time":"2025-11-26T11:20:43.034252658Z","level":"INFO","msg":"Resuming system monitor"}
+{"time":"2025-11-26T11:20:43.075728851Z","level":"INFO","msg":"Pausing system monitor"}
+{"time":"2025-11-26T11:20:48.1643523Z","level":"INFO","msg":"Resuming system monitor"}
+{"time":"2025-11-26T11:20:48.165780977Z","level":"INFO","msg":"Pausing system monitor"}
+{"time":"2025-11-26T11:20:51.90329857Z","level":"INFO","msg":"Resuming system monitor"}
+{"time":"2025-11-26T11:20:51.943847001Z","level":"INFO","msg":"Pausing system monitor"}
+{"time":"2025-11-26T11:21:43.983640446Z","level":"INFO","msg":"Resuming system monitor"}
+{"time":"2025-11-26T11:21:45.745818541Z","level":"INFO","msg":"Pausing system monitor"}
+{"time":"2025-11-26T11:21:48.243888359Z","level":"INFO","msg":"Resuming system monitor"}
+{"time":"2025-11-26T11:21:48.245663932Z","level":"INFO","msg":"Pausing system monitor"}
+{"time":"2025-11-26T11:21:50.428763487Z","level":"INFO","msg":"Resuming system monitor"}
+{"time":"2025-11-26T11:21:51.996371927Z","level":"INFO","msg":"Pausing system monitor"}
+{"time":"2025-11-26T11:23:55.069469522Z","level":"INFO","msg":"Resuming system monitor"}
+{"time":"2025-11-26T11:23:55.109724923Z","level":"INFO","msg":"Pausing system monitor"}
+{"time":"2025-11-26T11:23:55.274428256Z","level":"INFO","msg":"Resuming system monitor"}
+{"time":"2025-11-26T11:24:05.716098196Z","level":"INFO","msg":"Pausing system monitor"}
+{"time":"2025-11-26T11:24:10.463525028Z","level":"INFO","msg":"Resuming system monitor"}
+{"time":"2025-11-26T11:24:12.115267639Z","level":"INFO","msg":"Pausing system monitor"}
+{"time":"2025-11-26T11:24:13.650495031Z","level":"INFO","msg":"Resuming system monitor"}
+{"time":"2025-11-26T11:24:13.653191544Z","level":"INFO","msg":"Pausing system monitor"}
+{"time":"2025-11-26T11:24:16.116674095Z","level":"INFO","msg":"Resuming system monitor"}
+{"time":"2025-11-26T11:24:34.656870536Z","level":"INFO","msg":"Pausing system monitor"}
+{"time":"2025-11-26T11:33:03.295765081Z","level":"INFO","msg":"Resuming system monitor"}
+{"time":"2025-11-26T11:33:23.308762378Z","level":"INFO","msg":"Pausing system monitor"}
