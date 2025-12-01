@@ -1,0 +1,47 @@
+{"time":"2025-12-01T00:17:39.269428302Z","level":"INFO","msg":"stream: starting","core version":"0.19.7","symlink path":"/content/wandb/run-20251201_001739-fsq66mdr/logs/debug-core.log"}
+{"time":"2025-12-01T00:17:39.371836957Z","level":"INFO","msg":"created new stream","id":"fsq66mdr"}
+{"time":"2025-12-01T00:17:39.37187066Z","level":"INFO","msg":"stream: started","id":"fsq66mdr"}
+{"time":"2025-12-01T00:17:39.371917084Z","level":"INFO","msg":"writer: Do: started","stream_id":"fsq66mdr"}
+{"time":"2025-12-01T00:17:39.371936929Z","level":"INFO","msg":"handler: started","stream_id":"fsq66mdr"}
+{"time":"2025-12-01T00:17:39.372022601Z","level":"INFO","msg":"sender: started","stream_id":"fsq66mdr"}
+{"time":"2025-12-01T00:17:39.976964386Z","level":"INFO","msg":"Starting system monitor"}
+{"time":"2025-12-01T01:15:10.523231125Z","level":"INFO","msg":"api: retrying error","error":"Post \"https://api.wandb.ai/graphql\": read tcp 172.28.0.12:51432->35.186.228.49:443: read: connection reset by peer"}
+{"time":"2025-12-01T01:34:47.318963096Z","level":"INFO","msg":"Pausing system monitor"}
+{"time":"2025-12-01T01:34:47.397148332Z","level":"INFO","msg":"Resuming system monitor"}
+{"time":"2025-12-01T01:34:49.282733566Z","level":"INFO","msg":"Pausing system monitor"}
+{"time":"2025-12-01T01:35:50.337294979Z","level":"INFO","msg":"Resuming system monitor"}
+{"time":"2025-12-01T01:35:52.631107613Z","level":"INFO","msg":"Pausing system monitor"}
+{"time":"2025-12-01T01:46:27.098253949Z","level":"INFO","msg":"Resuming system monitor"}
+{"time":"2025-12-01T01:46:27.100966671Z","level":"INFO","msg":"Pausing system monitor"}
+{"time":"2025-12-01T01:46:29.777296943Z","level":"INFO","msg":"Resuming system monitor"}
+{"time":"2025-12-01T01:46:29.77851654Z","level":"INFO","msg":"Pausing system monitor"}
+{"time":"2025-12-01T01:47:08.73805305Z","level":"INFO","msg":"Resuming system monitor"}
+{"time":"2025-12-01T01:47:08.778930407Z","level":"INFO","msg":"Pausing system monitor"}
+{"time":"2025-12-01T01:48:25.253824558Z","level":"INFO","msg":"Resuming system monitor"}
+{"time":"2025-12-01T01:52:14.751196827Z","level":"INFO","msg":"Pausing system monitor"}
+{"time":"2025-12-01T01:56:04.886251236Z","level":"INFO","msg":"Resuming system monitor"}
+{"time":"2025-12-01T01:56:04.926889257Z","level":"INFO","msg":"Pausing system monitor"}
+{"time":"2025-12-01T01:56:17.079774118Z","level":"INFO","msg":"Resuming system monitor"}
+{"time":"2025-12-01T01:56:17.119890389Z","level":"INFO","msg":"Pausing system monitor"}
+{"time":"2025-12-01T01:56:22.277945182Z","level":"INFO","msg":"Resuming system monitor"}
+{"time":"2025-12-01T01:57:16.883927095Z","level":"INFO","msg":"Pausing system monitor"}
+{"time":"2025-12-01T01:58:39.842355462Z","level":"INFO","msg":"Resuming system monitor"}
+{"time":"2025-12-01T01:58:39.882877153Z","level":"INFO","msg":"Pausing system monitor"}
+{"time":"2025-12-01T01:58:43.860861966Z","level":"INFO","msg":"Resuming system monitor"}
+{"time":"2025-12-01T01:59:22.132944185Z","level":"INFO","msg":"Pausing system monitor"}
+{"time":"2025-12-01T02:02:19.617154956Z","level":"INFO","msg":"Resuming system monitor"}
+{"time":"2025-12-01T02:02:19.657929808Z","level":"INFO","msg":"Pausing system monitor"}
+{"time":"2025-12-01T02:02:22.391906224Z","level":"INFO","msg":"Resuming system monitor"}
+{"time":"2025-12-01T02:02:48.703966666Z","level":"INFO","msg":"Pausing system monitor"}
+{"time":"2025-12-01T02:13:42.132922461Z","level":"INFO","msg":"Resuming system monitor"}
+{"time":"2025-12-01T02:13:42.173872015Z","level":"INFO","msg":"Pausing system monitor"}
+{"time":"2025-12-01T02:13:44.815199267Z","level":"INFO","msg":"Resuming system monitor"}
+{"time":"2025-12-01T02:14:39.616927625Z","level":"INFO","msg":"Pausing system monitor"}
+{"time":"2025-12-01T02:16:21.523355824Z","level":"INFO","msg":"Resuming system monitor"}
+{"time":"2025-12-01T02:16:21.563865661Z","level":"INFO","msg":"Pausing system monitor"}
+{"time":"2025-12-01T02:16:22.897278492Z","level":"INFO","msg":"Resuming system monitor"}
+{"time":"2025-12-01T02:17:09.566927037Z","level":"INFO","msg":"Pausing system monitor"}
+{"time":"2025-12-01T02:18:48.095420848Z","level":"INFO","msg":"Resuming system monitor"}
+{"time":"2025-12-01T02:18:48.135861304Z","level":"INFO","msg":"Pausing system monitor"}
+{"time":"2025-12-01T02:18:50.009621081Z","level":"INFO","msg":"Resuming system monitor"}
+{"time":"2025-12-01T02:19:32.065930622Z","level":"INFO","msg":"Pausing system monitor"}

@@ -1,0 +1,298 @@
+[34m[1mwandb[0m: [33mWARNING[0m The `run_name` is currently set to the same value as `TrainingArguments.output_dir`. If this was not intended, please specify a different run name by setting the `TrainingArguments.run_name` parameter.
+save succesfully!
+Error: The file 'pikachu_article.txt' was not found. Please upload it.
+Error: The file '/content/drive/MyDrive/SPRL_ALL_MODELS/Qwen2.5-0.5B_finetuned/pikachu_article.txt' was not found. Please upload it.
+Testing with 5 samples:
+
+Sample 1:
+  Completion: Here’s a summary of the key points from the provided text:
+
+**Pokémon Overview:**
+"Pikachu" is a Pokémon from Generation I, widely recognized worldwide due to its popularity. This iconic creature was featured prominently in both video games and anime/animated series.
+
+**Physical Characteristics:**
+- **Size**: Small but cute, resembling mice.
+- **Hair Color**: Almost entirely white.
+- **Ear Shape**: Ears topped with dark patches.
+- **Tail Appearance**: Long, curved tail with spikes.
+- **Back & Flanks**: Two brown stripes visible near the head, often forgotten unless angry.
+- **Fur Type**: Soft fur covering body and face.
+- **Tail Storage**: Tail emits electric charges upon generation, glowing yellow during thunderbolts.
+
+**Biological Structure:**
+- **Legs**: Five fingered on forehand and hindlegs.
+- **Electricity Storage**: Large battery stored behind eyes.
+- **Tail Energy**: Electricity emitted when ready to use an Attack type move.
+
+**Gender Differences:**
+- Female vs Male:
+  - Both genders resemble males except their tails.
+  - Female tails round, bumpy, and contain a hole.
+  - Male tails are rounded at the ends, shiny, and store electricity.
+
+**Power Levels:**
+- Adult: Can charge over 50% full capacity.
+- Child/Pregnant: Charges around 40%.
+- Smaller Pokemon: Charge less than half.
+
+**Special Abilities:**
+- **Static**: Paralysis caused by touching.
+- **Electrician's Surge**: Ability to create electricity and send it through opponents.
+- **Lightning Strike**: Generates enough voltage to deal significant damage.
+
+**Evolution Mechanism:**
+- Evolves directly between generations.
+- From Pichu to Raichu via friends/friends.
+- Or vice versa after reaching Mega Evolution stage.
+
+**Additional Features:**
+- Has unique Fur patterns, colors, and textures.
+- Relatively rare among Pokémon.
+- Known for gentle interactions and loyalty towards trainers.
+
+This detailed overview covers Pikachu's origin, biology, evolution, behaviors, powers, and various special abilities, providing insight into why it holds such immense appeal across different media platforms.
+  Length: 2082
+  Reward: -15.820
+
+Sample 2:
+  Completion: This article provides detailed information about Pikachu, the electric-type Pokémon featured in Generation I video game series. Here’s a summary of key points:
+
+### Physical Appearance:
+- **Size**: Small, resembling mice but very cute.
+- **Fur Color**: Covered entirely in yellow fur, except for a pair of brown stripes near the front of the head.
+- **Tail**: Long, cylindrical, glowing yellow tail often visible during attacks.
+
+### Behavior and Interaction:
+- **Cuddly Nature**: Often cuddly due to its fluffy hair.
+- **Friendly Love Affair**: Like many pikas, they're fond of cuddling and getting scratches.
+- **Aggressive When Threatened/Angry**: Can growl fiercely if cornered.
+
+### Evolution:
+- **Species Evolution**:
+  - **Genius Level Evolution**: From Pichu.
+    - **Ability Upgrade**: Increases Volt Tackle.
+  - **Max Soup Evolution**: From Raichu.
+
+### Abilities:
+- **Static**: Paralysis effect after hitting something with a physical weapon.
+- **Electromagnetic Moves**: Ability to charge with Electricity and control it.
+- **Lightning Strikes**: Use of Lightning Rod.
+- **Electric Type Moves**: Includes Z-Wavez and Volt Tackle.
+
+### Special Moves:
+- **Volt Tackle**: Primarily useful against physical opponents.
+- **Gigavolt Havoc**: Unique move where you can stun your opponents by touching them.
+- **Z-Restock**: Used to restore lost vitality.
+- **X-Electricity**: Special move allowing Pikachu to tap out multiple types simultaneously.
+
+### Growth Patterns:
+- **Generation I**: Tiny, furry Pokémon similar to a mouse.
+- **Generation II & III**: Larger, more muscular versions, becoming Gigantamax.
+
+### Key Points About Pikachu:
+- **Nickname**: Known simply as Pikachu.
+- **Popularity**: Famous worldwide, serving as a Pokémon mascot.
+- **Color Scheme**: Mainly yellow, with hints of pink and white accents.
+- **Power Levels**: Initially smaller than other Pokémon, later growing stronger through evolution.
+
+This comprehensive overview covers not just the basic facts about Pikachu, but also highlights some unique aspects of its nature and capabilities within various genres.
+  Length: 2096
+  Reward: -15.960
+
+Sample 3:
+  Completion: **Summary:**
+
+"Pikachu" is a fictional electric-type Pokémon introduced in Generation I. This legendary creature became synonymous with the Pokémon mascot, appearing frequently in both video games and animated series. Here’s a summary of key points:
+
+### Biology:
+- **Physical Appearance:** Small, mouse-like Pokémon with yellow fur covering nearly every part except the head.
+- **Tail Characteristics:** Round at the end, with a hollow center and an inward dent resembling a heart.
+- **Back Features:** Two brown stripes, often forgotten but visible during attacks.
+- **Abilities:** Can summon electricity with static spells ("Static"), activate the Lightning Rod ability, learn various moves, and receive items called "Volt Tackle."
+
+### Behavior:
+- Friendly nature and fondness for hugs.
+- Aggressive tendencies towards threats and others.
+
+### Evolution Process:
+- **Generation I:** Born out of Pichu.
+- **Generation II:** Evolved into Raichu through touching thunder stones.
+- **Generation III & IV:** Created further versions via sharing saved data.
+
+### Abilities:
+- **Catastrophe:** Paralysis upon impact.
+- **Elektronica:** Ability to charge batteries.
+- **Electriquity:** Charge with electrical potential.
+- **Electricity Barrage:** Powerful electric attack.
+
+### Key Points:
+- **Mascot:** Primarily associated with Pokémon Green and Blue, becoming more iconic over generations due to frequent appearances.
+- **Power Level:** Higher-level Pokémon gain stronger abilities after reaching specific levels.
+
+This summary encapsulates the core characteristics and evolution process of the Pikachu species within the context of Generation I's Pokémon lore.
+  Length: 1660
+  Reward: -11.600
+
+Sample 4:
+  Completion: This summary covers various aspects of Pikachu, the iconic electric-type Pokémon introduced in Generation I:
+
+1. Physical Appearance:
+   - Small but adorable, resembling mice.
+   - Covered in yellow fur with white spots.
+   - Long, pointed ears with dark patches near the tips.
+   - Back has brown stripes, often overlooked due to lack of detail.
+
+2. Biology and Physiology:
+   - Tiny mouse-sized Pokémon.
+   - Have two brown stripes on both sides of the head.
+   - Large tail resembles a lightning bolt.
+   - Tail grows taller over generations.
+
+3. Behavior:
+   - Friendly nature, typically cuddly.
+   - Love to be petted and scrunched up.
+   - Aggressive under stress or fear.
+
+4. Evolution Process:
+   - Evolves into different forms based on friendliness.
+   - Can gigantamax into bigger versions called Gigantamax Pikachu.
+   - Moves include Volt Tackle, Static, and more specific moves like Z-Moves and Z-Crystals.
+
+5. Special Abilities:
+   - Ability to summon static effect through a Crystal.
+   - Z-Move Catastropheika, which activates Volt Tackle.
+   - 10,000,000 Volt Thunderbolts.
+   - G-Max move, G-Max Volt Crash.
+
+6. Gameplay Features:
+   - Particles appear when touching Thunder Stones.
+   - Partners during battles.
+   - Uses special items like Electrum Z for Mega Voltaic attacks.
+
+7. Rarity and Distribution:
+   - Common worldwide except in Kanto Region.
+   - Rare in Alola region due to limited space.
+
+8. Origin and Evolution History:
+   - Introduced in Generation I.
+   - Became famous after Pokemon Day.
+   - Has evolved multiple times throughout history.
+
+9. Notability:
+   - Known as the "most well-known" Pokémon globally.
+   - Represents Pikachu in many cultural references, e.g., music, art, and literature.
+
+This comprehensive overview highlights key points about Pikachu's origins, evolution, behavior, and impact across various media platforms, making it accessible even for those unfamiliar with Pokémon lore.
+  Length: 1939
+  Reward: -14.390
+
+Testing with 1 samples:
+
+Sample 1:
+  Completion: ### Summary of Pikachu
+
+#### Introduction and Popularity
+Pikachu, often referred to as "Pikachu" or simply "Pikachu," is a highly recognizable and iconic Pokémon. It was introduced in Generation I, making it one of the most widely recognized Pokémon in history. Over the years, Pikachu has become synonymous with the Pokémon world, serving as the Pokémon mascot and primary travel companion for many fans.
+
+#### Physical Appearance
+Pikachu is a small, mouse-like creature with yellow fur. Their ears are covered in black fur, and their back features two brown stripes. Their large tail is shaped like a lightning bolt, but it is often forgotten. Pikachu's cheeks have two red, circle-shaped pouches used for storing its electricity. They turn yellow and spark with electricity when ready to use an Electric attack, such as Thunderbolt.
+
+#### Behavior and Interaction
+Pikachu are generally friendly and love to be cuddled. They prefer to be stroked and have tails rubbed. However, if threatened or angry, they can become very aggressive. If someone pulls or steps on its tail, it may bite or shock anyone nearby.
+
+#### Special Abilities
+Pikachu can learn several special abilities, including Static, which causes paralysis in battle. They are also capable of learning Volt Tackle, a powerful Electric-type move exclusive to the Pikachu family of Pokémon.
+
+#### Evolution
+Pikachu evolves from Pichu if leveled up with high friendship and evolves into either Raichu if it touches a Thunder Stone or Alolan Raichu if it touches a Thunder Stone in Alola. Pikachu can Gigantamax into Gigantamax Pikachu, and can be found in Cramorant's Gorging Form.
+
+#### Additional Features
+- **Tail:** Rounded at the end, with an inward dent, resembling a heart.
+- **Tail Storage:** Stores all of the electricity generated during an Electric attack.
+- **Electricity:** Can cause lightning storms.
+- **Power:** Equal to a power plant.
+- **Lightning Strikes:** Ability to generate small surges of electrical energy.
+- **Tail Rubbing:** Ability to rub the tail to store electricity.
+- **Tail Biting:** Ability to bite or shock anyone near the tail.
+- **Tail Touching:** Ability to touch the tail to summon a group of Pikachu.
+- **Tail Smashing:** Ability to smash the tail to release electricity.
+- **Tail Stroking:** Ability to stroke the tail to store
+  Length: 2331
+  Reward: -18.310
+
+Testing with 1 samples:
+
+Sample 1:
+  Completion: Pikachu is a Pokémon that was introduced in Generation I. It's a small, cute mouse-like creature with yellow fur. It's famous for being the Pokémon mascot. In the games, Pikachu is the main travel companion and partner to Pokémon Yellow Version: Special Pikachu Edition and its remake Pokémon: Let's Go, Pikachu! In the anime, Pikachu appears regularly as the main travel companion and partner to Ash Ketchum. Another variant partners alongside Professor Friede in Pokémon Horizons: The Series.
+
+Pikachu has yellow fur, long yellow ears, a back with two brown stripes, and a large tail shaped like a lightning bolt. It has short arms with five tiny fingers on forehands and three sharp fingers on hind legs. On its cheeks, there are two red, circle-shaped pouches used for storing its electricity. When it uses an Electric attack, it turns yellow and sparks with electricity. It can generate small surges of electrical energy in anger or for protection, like in the anime.
+
+Pikachu is the only Pokémon that gets value and can make use of the effects of the Light Ball held item in battle. It's also capable of learning Volt Tackle, a powerful Electric-type physical move exclusive to the Pikachu family of Pokémon. Pikachu is one of the rarest Pokémon in the world, with only 50,000 copies in existence.
+
+Pikachu evolves from Pichu if leveled up with high friendship and evolves into either Raichu if it touches a Thunder Stone or Alolan Raichu if it touches a Thunder Stone in Alola. It can Gigantamax into Gigantamax Pikachu, and can be found in Cramorant's Gorging Form.
+  Length: 1575
+  Reward: -10.750
+
+Testing with 1 samples:
+
+Sample 1:
+  Completion: Pikachu, the electric-type Pokémon, is the most famous and recognizable among all Pokémon. It was introduced in Generation I and became the Pokémon mascot. Pikachu is known for its cute appearance, long ears, and tail. It has two brown stripes on its back, and its tail is shaped like a lightning bolt. It has short arms with five tiny fingers on forehands and three sharp fingers on hind legs. On its cheeks, there are two red, circle-shaped pouches used for storing its electricity. When it uses an Electric attack, it can generate small surges of electrical energy. Pikachu can also generate electricity in anger or for protection. In the anime, Pikachu appears regularly as the main travel companion and partner to Ash Ketchum. In the games, it is the version mascot and first partner Pokémon of Pokémon Yellow Version: Special Pikachu Edition and its remake Pokémon: Let's Go, Pikachu! It is also the only Pokémon in Sun and Moon that can Gigantamax. Pikachu is also capable of learning Volt Tackle, a special move. It is one of the 32 Pokémon in Pokémon Sword and Pokémon Shield that can Gigantamax.
+  Length: 1105
+  Reward: -6.050
+
+Testing with 1 samples:
+
+Sample 1:
+  Completion: Pikachu, the electric-type Pokémon, was introduced in Generation I. Over the years, it has become one of the most recognizable and beloved Pokémon. In the games, Pikachu is the main travel companion and partner to Ash Ketchum. In the anime, it appears frequently as the main travel companion and partner to Ash Ketchum. It has a round tail with a heart-shaped tip, and its fur is yellow. It has two brown stripes on its back, and its large tail is shaped like a lightning bolt. When it uses an Electric attack, it emits a bright yellow glow and generates a surge of electrical energy. It is known to store its electricity in its tail, turning yellow and sparking when it needs it. Pikachu is often friendly and loves to be cuddled. However, if threatened or angry, it can be aggressive. In the anime, it greets others by shocking them and gathering in groups to search for Thunderstones. It is one of the few Pokémon in Sun and Moon that can learn Volt Tackle. In Pokémon Black and White, Pikachu learns the Lightning Rod ability. In Pokémon Sword and Pokémon Shield, Pikachu can Gigantamax by leveling up with high friendship. In Generation IV, Pikachu became Gigantamax Pikachu. In Pokémon: Let's Go, Pikachu!, Pikachu turns into a giant version of itself. In Pokémon: A Plethora of Pikachu! and "A Plethora of Pikachu!" according to Pikala, the fur from Pikachu in the Kanto region sparkles in sunlight, while the fur from Alola is silky smooth and shines in sunlight. In the wild of the Kanto region, they live in big groups deep in forests. In Pokémon: A Plethora of Pikachu! according to Ash in "Gotta Catch a What?", Pikachu greet one another by shocking them and sometimes they gather up in big groups to search for Thunderstones. In the wild of Alola, they greet each other by sniffing one another and rubbing their tails together. In Pokémon: A Plethora of Pikachu! according to Ash, Pikachu greet one another by shocking them and sometimes they gather up in big groups to search for Thunderstones. In the wild of Alola, they greet each other by sniffing one another and rubbing their tails together. In Pokémon: A Plethora of Pikachu! according to Ash, Pikachu greet one another by shocking them and sometimes they gather up in big groups to search for Thunderstones. In the wild of Alola, they greet
+  Length: 2311
+  Reward: -18.110
+
+Testing with 1 samples:
+
+Sample 1:
+  Completion: Pikachu, the iconic electric-type Pokémon, was introduced in Generation I. Known for its cute mouse-like appearance and energetic personality, Pikachu is beloved by fans worldwide.
+
+Physically, Pikachu is small but cute, with yellow fur covering its body. It has long yellow ears tipped with black, resembling a lightning bolt. Its back has two brown stripes, and its tail is shaped like a lightning bolt, often forgotten.
+
+In Pokémon series, Pikachu appears frequently as the main travel companion and partner to Ash Ketchum. Another variant partners alongside Professor Friede in Pokémon Horizons: The Series.
+
+Biology-wise, Pikachu is small, mouse-like, and covered in yellow fur. Its tail is rounded at the end and has an inward dent, resembling a heart.
+
+Behaviorally, Pikachu is friendly and loves cuddling. When threatened, it can become aggressive. It's known for its playful nature and love for tails.
+
+Electricity is its primary power source. When charged, it can unleash a powerful lightning strike.
+
+Pikachu can evolve into different forms, including Gigantamax, which makes it even more formidable.
+
+Special abilities include Static, which causes paralysis, and Z-Moves like Catastropika and 10,000,000 Volt Thunderbolt.
+
+Pikachu can learn Volt Tackle, a special move that activates a Z-Crystal.
+
+Pikachu can also learn Zippy Zap, Floaty Fall, Splishy Splash, and Partner Power.
+
+Pikachu can evolve into Raichu, which is the only Pokémon in Sun and Moon that can Gigantamax.
+
+Pikachu can evolve into Gigantamax Pikachu, which is the only known Pokémon capable of using the G-Max move.
+
+Evolutionary history includes levels 45-60, where Pikachu evolves into Raichu, and levels 70-80, where it evolves into Gigantamax Pikachu.
+
+Overall, Pikachu is a beloved and versatile Pokémon, embodying the spirit of friendship and loyalty.
+  Length: 1851
+  Reward: -16.510
+
+Testing with 1 samples:
+
+Sample 1:
+  Completion: Pikachu, the electric-type Pokémon, was introduced in Generation I. It's known for being the most popular Pokémon and serves as the Pokémon mascot. In the games, Pikachu is the main travel companion and partner to Pokémon Yellow Version: Special Pikachu Edition and its remake Pokémon: Let's Go, Pikachu! In the anime, Pikachu appears regularly as the main travel companion and partner to Ash Ketchum. Another variant partners alongside Professor Friede in Pokémon Horizons: The Series.
+
+Physically, Pikachu is small, mouse-like, and covered in yellow fur. It has long yellow ears tipped with black, a back with two brown stripes, and a large tail shaped like a lightning bolt. Its cheeks have two red, circle-shaped pouches for storing electricity. When it uses an Electric attack, it emits a bright yellow glow, generating small surges of electrical energy.
+
+Pikachu can be shapeshifted into Gigantamax, becoming larger and more muscular. It also has a special Z-Move called Catastropika, which can cause paralysis if hit by a physical move.
+
+Pikachu is the only Pokémon in Sun and Moon that can learn Volt Tackle, a special move. It's also capable of learning special moves: Zippy Zap, Floaty Fall, Splishy Splash, and the Partner Power, Pika Papow.
+
+Pikachu can evolve from Pichu to Raichu, and from Raichu to Gigantamax. Pikachu can Gigantamax into Gigantamax Pikachu, and can be found in Cramorant's Gorging Form.
+
+Pikachu is one of the 32 Pokémon in Pokémon Sword and Pokémon Shield that can Gigantamax by leveling up with high friendship. It's also possible to find Pikachu in Cramorant's Gorging Form.
+  Length: 1615
+  Reward: -6.150

@@ -1,0 +1,16 @@
+{"time":"2025-12-01T00:05:56.153978278Z","level":"INFO","msg":"stream: starting","core version":"0.19.7","symlink path":"/content/wandb/run-20251201_000556-ec1khcb5/logs/debug-core.log"}
+{"time":"2025-12-01T00:05:56.256475753Z","level":"INFO","msg":"created new stream","id":"ec1khcb5"}
+{"time":"2025-12-01T00:05:56.256526786Z","level":"INFO","msg":"stream: started","id":"ec1khcb5"}
+{"time":"2025-12-01T00:05:56.256569287Z","level":"INFO","msg":"writer: Do: started","stream_id":"ec1khcb5"}
+{"time":"2025-12-01T00:05:56.256580278Z","level":"INFO","msg":"sender: started","stream_id":"ec1khcb5"}
+{"time":"2025-12-01T00:05:56.256722834Z","level":"INFO","msg":"handler: started","stream_id":"ec1khcb5"}
+{"time":"2025-12-01T00:05:57.258076412Z","level":"INFO","msg":"Starting system monitor"}
+{"time":"2025-12-01T00:06:12.611419026Z","level":"INFO","msg":"Pausing system monitor"}
+{"time":"2025-12-01T00:08:31.653041404Z","level":"INFO","msg":"stream: closing","id":"ec1khcb5"}
+{"time":"2025-12-01T00:08:31.653076328Z","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2025-12-01T00:08:31.653978508Z","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2025-12-01T00:08:33.003681783Z","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2025-12-01T00:08:33.256431836Z","level":"INFO","msg":"handler: closed","stream_id":"ec1khcb5"}
+{"time":"2025-12-01T00:08:33.256469787Z","level":"INFO","msg":"sender: closed","stream_id":"ec1khcb5"}
+{"time":"2025-12-01T00:08:33.256457125Z","level":"INFO","msg":"writer: Close: closed","stream_id":"ec1khcb5"}
+{"time":"2025-12-01T00:08:33.2565424Z","level":"INFO","msg":"stream: closed","id":"ec1khcb5"}

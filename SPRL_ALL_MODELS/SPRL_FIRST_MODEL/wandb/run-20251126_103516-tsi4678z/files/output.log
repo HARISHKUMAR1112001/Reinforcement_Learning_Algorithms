@@ -1,0 +1,180 @@
+save succesfully!
+Model loaded successfully!
+Testing with 5 samples:
+/usr/local/lib/python3.12/dist-packages/transformers/generation/utils.py:2134: UserWarning: You are calling .generate() with the `input_ids` being on a device type different than your model's device. `input_ids` is on cpu, whereas the model is on cuda. You may experience unexpected behaviors or slower generation. Please make sure that you have put `input_ids` to the correct device by calling for example input_ids = input_ids.to('cuda') before running `.generate()`.
+  warnings.warn(
+
+Testing with 5 samples:
+
+Testing with 5 samples:
+
+Testing with 5 samples:
+
+Sample 1:
+  Completion: Summarize this article: Climate change is a pressing global issue...
+  Length: 68
+  Reward: -18
+
+Sample 2:
+  Completion: Summarize this article: Climate change is a pressing global issue...
+  Length: 68
+  Reward: -18
+
+Sample 3:
+  Completion: Summarize this article: Climate change is a pressing global issue...
+  Length: 68
+  Reward: -18
+
+Sample 4:
+  Completion: Summarize this article: Climate change is a pressing global issue...
+  Length: 68
+  Reward: -18
+
+Sample 5:
+  Completion: Summarize this article: Climate change is a pressing global issue...
+
+I hope this helps! Let me know if you have any further questions.
+  Length: 135
+  Reward: -85
+
+Testing with 5 samples:
+
+Sample 1:
+  Completion:
+    Summarise this article :
+
+
+
+# Test the function
+assert main() == {'title': 'The Importance of Hard Work', 'author': 'John Doe', 'content': 'This article is about the importance of hard work. It explains the benefits of hard work
+  Length: 241
+  Reward: -191
+
+Sample 2:
+  Completion:
+    Summarise this article :
+
+    1. The following are the main reasons why people get sick from COVID-19:
+        1. The rapid spread of the virus
+        2. The weakening of the immune system
+        3. The poor air circulation
+        4. The lack of proper
+  Length: 264
+  Reward: -214
+
+Sample 3:
+  Completion:
+    Summarise this article :
+
+
+
+# In[186]:
+
+
+def extract_attributes(text):
+    """Extracts all attributes of a string."""
+    attributes = []
+    for word in text.split():
+        if word.lower() in ['yes',
+  Length: 219
+  Reward: -169
+
+Testing with 5 samples:
+
+Sample 1:
+  Completion:
+    Summarise this article :
+
+    As we write, 2023 is set to be the warmest year on record. The year will end in the aftermath of one of the worst pandemics in modern history, rising food insecurity, and an accelerating extinction crisis. Georgina Mace foresaw that addressing these challenges would require a new global science [1], but what has this science achieved and where is it headed? To mark PLOS Biology’s 20th anniversary, we reflect on the past two decades of research in the field of global change ecology and where the next two decades might take us.
+
+Global change ecology is a young field and has, until now, lacked a formal definition. To our knowledge, the term first appeared in a popular magazine article in 1991 [2] and gained wider attention in a 1994 review [3], neither of which included an explicit definition. Here, we broadly define global change ecology as the study of how human activities alter the interactions between populations or communities of organisms and the natural environment across large spatial or temporal scales. Major drivers of global change include climate change, land transformation, interference with biogeochemical cycles, pollution, and the transport of species beyond their native ranges [3]. The field has its roots in early ecology that aimed to estimate the flow of energy and elements through ecosystems and the primary production of the Earth as a whole [4]. Independently, the application of systems science to study how different parts of the natural environment, such as the biosphere or atmosphere, interact with each other has laid the foundation for understanding human impacts on these systems and their interactions [5]. Arguably synonymous with the term global change biology that studies the responses of species to environmental change, global change ecology focuses on the interactions between organisms and their changing environments, such as feedbacks onto biophysical processes.
+
+Only 3 years after the first issue of PLOS Biology was published, William Schlesinger published the first review of global change ecology [4]. Revisiting the research undertaken thereafter, we think there is reason to be hopeful that we can tackle the societal challenges that global change ecology aims to solve (Table 1).
+
+    1. As we wrote, 2023 is set to be the warmest year on record. We have a responsibility to note the contributions of the past decade to understanding global change ecology.
+
+Table 1: Review of the latest research
+  Length: 2502
+  Reward: -2452
+
+Sample 2:
+  Completion:
+    Summarise this article :
+
+    As we write, 2023 is set to be the warmest year on record. The year will end in the aftermath of one of the worst pandemics in modern history, rising food insecurity, and an accelerating extinction crisis. Georgina Mace foresaw that addressing these challenges would require a new global science [1], but what has this science achieved and where is it headed? To mark PLOS Biology’s 20th anniversary, we reflect on the past two decades of research in the field of global change ecology and where the next two decades might take us.
+
+Global change ecology is a young field and has, until now, lacked a formal definition. To our knowledge, the term first appeared in a popular magazine article in 1991 [2] and gained wider attention in a 1994 review [3], neither of which included an explicit definition. Here, we broadly define global change ecology as the study of how human activities alter the interactions between populations or communities of organisms and the natural environment across large spatial or temporal scales. Major drivers of global change include climate change, land transformation, interference with biogeochemical cycles, pollution, and the transport of species beyond their native ranges [3]. The field has its roots in early ecology that aimed to estimate the flow of energy and elements through ecosystems and the primary production of the Earth as a whole [4]. Independently, the application of systems science to study how different parts of the natural environment, such as the biosphere or atmosphere, interact with each other has laid the foundation for understanding human impacts on these systems and their interactions [5]. Arguably synonymous with the term global change biology that studies the responses of species to environmental change, global change ecology focuses on the interactions between organisms and their changing environments, such as feedbacks onto biophysical processes.
+
+Only 3 years after the first issue of PLOS Biology was published, William Schlesinger published the first review of global change ecology [4]. Revisiting the research undertaken thereafter, we think there is reason to be hopeful that we can tackle the societal challenges that global change ecology aims to solve (Table 1).
+
+
+    1. The decade of the 2000s: A period of rapid technological and economic growth, which has created new opportunities for environmental sustainability. However, the development of new technologies has also led to concerns about the potential impact on biodiversity
+  Length: 2559
+  Reward: -2509
+
+Sample 3:
+  Completion:
+    Summarise this article :
+
+    As we write, 2023 is set to be the warmest year on record. The year will end in the aftermath of one of the worst pandemics in modern history, rising food insecurity, and an accelerating extinction crisis. Georgina Mace foresaw that addressing these challenges would require a new global science [1], but what has this science achieved and where is it headed? To mark PLOS Biology’s 20th anniversary, we reflect on the past two decades of research in the field of global change ecology and where the next two decades might take us.
+
+Global change ecology is a young field and has, until now, lacked a formal definition. To our knowledge, the term first appeared in a popular magazine article in 1991 [2] and gained wider attention in a 1994 review [3], neither of which included an explicit definition. Here, we broadly define global change ecology as the study of how human activities alter the interactions between populations or communities of organisms and the natural environment across large spatial or temporal scales. Major drivers of global change include climate change, land transformation, interference with biogeochemical cycles, pollution, and the transport of species beyond their native ranges [3]. The field has its roots in early ecology that aimed to estimate the flow of energy and elements through ecosystems and the primary production of the Earth as a whole [4]. Independently, the application of systems science to study how different parts of the natural environment, such as the biosphere or atmosphere, interact with each other has laid the foundation for understanding human impacts on these systems and their interactions [5]. Arguably synonymous with the term global change biology that studies the responses of species to environmental change, global change ecology focuses on the interactions between organisms and their changing environments, such as feedbacks onto biophysical processes.
+
+Only 3 years after the first issue of PLOS Biology was published, William Schlesinger published the first review of global change ecology [4]. Revisiting the research undertaken thereafter, we think there is reason to be hopeful that we can tackle the societal challenges that global change ecology aims to solve (Table 1).
+
+     TABLE 1: Summary of Recent Research in Global Change Ecology
+	* Research areas: 		+ Global change and ecosystem services
+	* Impacts on human well-being: 		+ Climate change, biodiversity loss, food security
+
+  Length: 2498
+  Reward: -2448
+
+Sample 4:
+  Completion:
+    Summarise this article :
+
+    As we write, 2023 is set to be the warmest year on record. The year will end in the aftermath of one of the worst pandemics in modern history, rising food insecurity, and an accelerating extinction crisis. Georgina Mace foresaw that addressing these challenges would require a new global science [1], but what has this science achieved and where is it headed? To mark PLOS Biology’s 20th anniversary, we reflect on the past two decades of research in the field of global change ecology and where the next two decades might take us.
+
+Global change ecology is a young field and has, until now, lacked a formal definition. To our knowledge, the term first appeared in a popular magazine article in 1991 [2] and gained wider attention in a 1994 review [3], neither of which included an explicit definition. Here, we broadly define global change ecology as the study of how human activities alter the interactions between populations or communities of organisms and the natural environment across large spatial or temporal scales. Major drivers of global change include climate change, land transformation, interference with biogeochemical cycles, pollution, and the transport of species beyond their native ranges [3]. The field has its roots in early ecology that aimed to estimate the flow of energy and elements through ecosystems and the primary production of the Earth as a whole [4]. Independently, the application of systems science to study how different parts of the natural environment, such as the biosphere or atmosphere, interact with each other has laid the foundation for understanding human impacts on these systems and their interactions [5]. Arguably synonymous with the term global change biology that studies the responses of species to environmental change, global change ecology focuses on the interactions between organisms and their changing environments, such as feedbacks onto biophysical processes.
+
+Only 3 years after the first issue of PLOS Biology was published, William Schlesinger published the first review of global change ecology [4]. Revisiting the research undertaken thereafter, we think there is reason to be hopeful that we can tackle the societal challenges that global change ecology aims to solve (Table 1).
+
+
+
+1. The most pressing issue is the lack of understanding of how environmental changes affect the global food system.
+
+A.
+
+2. The second most pressing concern is the role of environmental change in the extinction crisis.
+
+A.
+
+
+  Length: 2517
+  Reward: -2467
+
+Sample 5:
+  Completion:
+    Summarise this article :
+
+    As we write, 2023 is set to be the warmest year on record. The year will end in the aftermath of one of the worst pandemics in modern history, rising food insecurity, and an accelerating extinction crisis. Georgina Mace foresaw that addressing these challenges would require a new global science [1], but what has this science achieved and where is it headed? To mark PLOS Biology’s 20th anniversary, we reflect on the past two decades of research in the field of global change ecology and where the next two decades might take us.
+
+Global change ecology is a young field and has, until now, lacked a formal definition. To our knowledge, the term first appeared in a popular magazine article in 1991 [2] and gained wider attention in a 1994 review [3], neither of which included an explicit definition. Here, we broadly define global change ecology as the study of how human activities alter the interactions between populations or communities of organisms and the natural environment across large spatial or temporal scales. Major drivers of global change include climate change, land transformation, interference with biogeochemical cycles, pollution, and the transport of species beyond their native ranges [3]. The field has its roots in early ecology that aimed to estimate the flow of energy and elements through ecosystems and the primary production of the Earth as a whole [4]. Independently, the application of systems science to study how different parts of the natural environment, such as the biosphere or atmosphere, interact with each other has laid the foundation for understanding human impacts on these systems and their interactions [5]. Arguably synonymous with the term global change biology that studies the responses of species to environmental change, global change ecology focuses on the interactions between organisms and their changing environments, such as feedbacks onto biophysical processes.
+
+Only 3 years after the first issue of PLOS Biology was published, William Schlesinger published the first review of global change ecology [4]. Revisiting the research undertaken thereafter, we think there is reason to be hopeful that we can tackle the societal challenges that global change ecology aims to solve (Table 1).
+
+     [1] [2] [3]
+
+[4] [5]
+
+[6] [7]
+
+[8] [9]
+
+[10] [11]
+
+[12] [
+  Length: 2349
+  Reward: -2299
+
+Mounted at /content/drive
