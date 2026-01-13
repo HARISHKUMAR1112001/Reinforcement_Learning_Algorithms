@@ -792,7 +792,11 @@ def main():
     plot_returns(returns_linearS, "Linear SARSA")
     plot_returns(returns_linearQ, "Linear Q-learning")
     plot_returns(returns_deepQ, "Deep Q-network learning")
-main()
+
+
+if __name__ == "__main__":
+    main()
+
 
 # import pandas as pd
 
