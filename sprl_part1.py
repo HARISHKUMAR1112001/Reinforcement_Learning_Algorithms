@@ -688,6 +688,7 @@ def deep_q_network_learning(env, max_episodes, learning_rate, gamma, epsilon, ba
 
     return dqn, returns
 
+
 def plot_returns(returns, title):
     returns = np.array(returns)
     moving_avg = np.convolve(returns, np.ones(20)/20, mode='valid')
@@ -745,14 +746,14 @@ def main():
     print('## Sarsa')
     policy, value, returnsS = sarsa(env, max_episodes=750, eta=1.0, gamma=gamma, epsilon=0.8, seed=seed)
     env.render(policy, value)
-    plot_returns(returnsS, "SARSA")
+
 
     print('')
 
     print('## Q-learning')
     policy, value, returnsQ = q_learning(env, max_episodes=1250, eta=0.5, gamma=gamma, epsilon=0.5, seed=seed)
     env.render(policy, value)
-    plot_returns(returnsQ, "Q-learning")
+
 
     print('')
 
@@ -763,16 +764,15 @@ def main():
     parameters, returns_linearS = linear_sarsa(linear_env, max_episodes, eta=0.5, gamma=gamma, epsilon=0.5, seed=seed)
     policy, value = linear_env.decode_policy(parameters)
     linear_env.render(policy, value)
-    plot_returns(returns_linearS, "Linear SARSA")
+
 
     print('')
 
     print('## Linear Q-learning')
 
-    parameters, returns_linearQ = linear_q_learning(linear_env, max_episodes=max_episodes, eta=0.5, gamma=gamma, epsilon=0.5, seed=seed)
+    parameters, returns_linearQ = linear_q_learning(linear_env, max_episodes, eta=0.5, gamma=gamma, epsilon=0.5, seed=seed)
     policy, value = linear_env.decode_policy(parameters)
     linear_env.render(policy, value)
-    plot_returns(returns_linearQ, "Linear Q-learning")
 
     print('')
 
@@ -785,10 +785,14 @@ def main():
                                   fc_out_features=8, seed=4)
     policy, value = image_env.decode_policy(dqn)
     image_env.render(policy, value)
+
+
+    plot_returns(returnsS, "SARSA")
+    plot_returns(returnsQ, "Q-learning")
+    plot_returns(returns_linearS, "Linear SARSA")
+    plot_returns(returns_linearQ, "Linear Q-learning")
     plot_returns(returns_deepQ, "Deep Q-network learning")
-
 main()
-
 
 # import pandas as pd
 
