@@ -159,12 +159,8 @@ class FrozenLake(Environment):
                 
             print(lake.reshape(self.lake.shape))
         else:
-            # UTF-8 arrows look nicer, but cannot be used in LaTeX
-            # https://www.w3schools.com/charsets/ref_utf_arrows.asp
             utf_actions = ['↑', '←', '↓', '→']
-            actions = ['^', '<', 'v', '>']
-
-            
+            #actions = ['^', '<', 'v', '>']
             print('Lake:')
             print(self.lake)
         
@@ -437,7 +433,7 @@ def linear_sarsa(env, max_episodes, eta, gamma, epsilon, seed=None):
 
         q = features.dot(theta)  # Q-values for all actions in current state
         
-        # Choose initial action using epsilon-greedy
+        #Choose initial action using epsilon-greedy
         if random_state.rand() < epsilon[i]:
             a = random_state.choice(env.n_actions)
         else:
@@ -447,16 +443,16 @@ def linear_sarsa(env, max_episodes, eta, gamma, epsilon, seed=None):
         
         done = False
         while not done:
-            # Take action, observe next state and reward
+            #Take action, observe next state and reward
             next_features, r, done = env.step(a)
             
             episode_return += discount * r
             discount *= gamma
 
-            # Compute Q-values for next state
+            #Compute Q-values for next state
             next_q = next_features.dot(theta)
             
-            # Choose next action using epsilon-greedy
+            #Choose next action using epsilon-greedy
             if random_state.rand() < epsilon[i]:
                 next_a = random_state.choice(env.n_actions)
             else:
@@ -604,19 +600,19 @@ class DeepQNetwork(torch.nn.Module):
         actions = np.array([t[1] for t in transitions], dtype=np.int64)
         rewards = np.array([t[2] for t in transitions], dtype=np.float32)
         next_states = np.array([t[3] for t in transitions], dtype=np.float32)
-        dones = np.array([t[4] for t in transitions], dtype=np.float32)  # 0.0 or 1.0
+        dones = np.array([t[4] for t in transitions], dtype=np.float32)
 
         # Q(s,a)
-        q_all = self(states)  # float32
+        q_all = self(states)
         actions_t = torch.tensor(actions, dtype=torch.int64).view(-1, 1)
-        q = q_all.gather(1, actions_t).squeeze(1)  # shape: [batch]
+        q = q_all.gather(1, actions_t).squeeze(1)
 
         with torch.no_grad():
-            next_q = tdqn(next_states).max(dim=1)[0]  # float32
-            dones_t = torch.tensor(dones, dtype=torch.float32)  # float32
+            next_q = tdqn(next_states).max(dim=1)[0]
+            dones_t = torch.tensor(dones, dtype=torch.float32)  
             next_q = next_q * (1.0 - dones_t)
 
-        target = torch.tensor(rewards, dtype=torch.float32) + gamma * next_q  # float32
+        target = torch.tensor(rewards, dtype=torch.float32) + gamma * next_q  
 
         loss = torch.nn.functional.mse_loss(q, target)
 
